@@ -1,0 +1,24 @@
+name: sensores_firebase
+description: App de sensores del celular con Firebase, version final.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.4
+  sensors_plus: ^6.1.0
+  battery_plus: ^6.2.0
+  proximity_sensor: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true

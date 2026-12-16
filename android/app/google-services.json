@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "710017322508",
+    "project_id": "parcial-2-126e9",
+    "storage_bucket": "parcial-2-126e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710017322508:android:095d2e5957272c62882829",
+        "android_client_info": {
+          "package_name": "com.abigael.sensores_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhXrG9Sw4FbeLaN4o96g6N65HjPizEvAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:710017322508:android:05d81a6fad3d481c882829",
+        "android_client_info": {
+          "package_name": "com.example.parcial_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhXrG9Sw4FbeLaN4o96g6N65HjPizEvAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
